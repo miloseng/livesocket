@@ -1,0 +1,13 @@
+{
+  "name": "livesocket",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace @livesocket/server run dev",
+    "dev:web": "npm --workspace @livesocket/web run dev",
+    "dev:cli": "npm --workspace @livesocket/cli run dev",
+    "build": "npm run -ws build"
+  }
+}
